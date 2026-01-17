@@ -1,4 +1,4 @@
-# Guía del Camarero - Bar Paco
+# Manual App de comandas - Bar Paco
 
 ---
 
